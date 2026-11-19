@@ -2,7 +2,7 @@
 
 **Repo:** eric847b/zero-cost-wealth-playbook-tool  
 **Version:** 1.0.3  
-**Updated:** 2026-10-26  
+**Updated:** 2026-11-19  
 **Preferred currency path:** true  
 **Mode:** autonomous · free-only
 
@@ -46,6 +46,7 @@
   "free_only": true,
   "top_experiment": "setup-session-offer",
   "top_score": 49.67,
+  "updated": "2026-11-19",
   "capabilities": [
     "tracker",
     "runway",
