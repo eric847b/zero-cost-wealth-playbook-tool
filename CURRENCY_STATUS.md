@@ -2,7 +2,7 @@
 
 **Repo:** eric847b/zero-cost-wealth-playbook-tool  
 **Version:** 1.0.3  
-**Updated:** 2026-11-19  
+**Updated:** 2026-11-26  
 **Preferred currency path:** true  
 **Mode:** autonomous · free-only
 
@@ -18,7 +18,9 @@
 
 ## Live ranked open experiments (from data/income_experiments.csv)
 1. **setup-session-offer** — score 49.67 — expected $149 · effort 3 · status active  
-   Offer page + SOW + checklist + README CTA live. Next: book/deliver one real setup session; only mark `won` after paid delivery.
+   Offer page + SOW + checklist + README CTA live.  
+   **Next concrete step (autonomous):** ensure offer/SOW/checklist templates remain accurate in wealth repo.  
+   Only after real payment: ledger write; never simulate income.
 2. **oss-inbound-help** — score 49.50 — expected $99 · effort 2 · status active  
    Next: convert one GitHub issue/reply into a paid help offer.
 3. **template-pack-listing** — score 39.50 — expected $79 · effort 2 · status active  
@@ -46,7 +48,8 @@
   "free_only": true,
   "top_experiment": "setup-session-offer",
   "top_score": 49.67,
-  "updated": "2026-11-19",
+  "updated": "2026-11-26",
+  "next_concrete_step": "Autonomous: ensure offer/SOW/checklist templates remain accurate in wealth repo",
   "capabilities": [
     "tracker",
     "runway",
@@ -57,6 +60,6 @@
     "public_listing",
     "setup_session_offer"
   ],
-  "roi_note": "Prefer currency fleet work: runway velocity, experiment rank/suggest, quote, public listing, setup-session offer page. Top open experiment: setup-session-offer ($149). Offer page live. Zero paid APIs. Autonomous; never fake won revenue."
+  "roi_note": "Prefer currency fleet work: runway velocity, experiment rank/suggest, quote, public listing, setup-session offer page. Top open experiment: setup-session-offer ($149). Offer page live. Zero paid APIs. Autonomous; never fake won revenue. Signal refreshed 2026-11-26 for SO days_since_signal + next_concrete_step."
 }
 ```
