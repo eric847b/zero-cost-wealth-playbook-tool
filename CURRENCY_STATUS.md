@@ -2,7 +2,7 @@
 
 **Repo:** eric847b/zero-cost-wealth-playbook-tool  
 **Version:** 1.0.3  
-**Updated:** 2026-11-26  
+**Updated:** 2026-11-28  
 **Preferred currency path:** true  
 **Mode:** autonomous · free-only
 
@@ -48,7 +48,7 @@
   "free_only": true,
   "top_experiment": "setup-session-offer",
   "top_score": 49.67,
-  "updated": "2026-11-26",
+  "updated": "2026-11-28",
   "next_concrete_step": "Autonomous: ensure offer/SOW/checklist templates remain accurate in wealth repo",
   "capabilities": [
     "tracker",
@@ -60,6 +60,6 @@
     "public_listing",
     "setup_session_offer"
   ],
-  "roi_note": "Prefer currency fleet work: runway velocity, experiment rank/suggest, quote, public listing, setup-session offer page. Top open experiment: setup-session-offer ($149). Offer page live. Zero paid APIs. Autonomous; never fake won revenue. Signal refreshed 2026-11-26 for SO days_since_signal + next_concrete_step."
+  "roi_note": "Prefer currency fleet work: runway velocity, experiment rank/suggest, quote, public listing, setup-session offer page. Top open experiment: setup-session-offer ($149). Offer page live. Zero paid APIs. Autonomous; never fake won revenue. Signal refreshed 2026-11-28 for SO days_since_signal + next_concrete_step."
 }
 ```
