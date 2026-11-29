@@ -2,7 +2,7 @@
 
 **Repo:** eric847b/zero-cost-wealth-playbook-tool  
 **Version:** 1.0.3  
-**Updated:** 2026-11-28  
+**Updated:** 2026-11-28T22:14Z  
 **Preferred currency path:** true  
 **Mode:** autonomous · free-only
 
@@ -18,8 +18,8 @@
 
 ## Live ranked open experiments (from data/income_experiments.csv)
 1. **setup-session-offer** — score 49.67 — expected $149 · effort 3 · status active  
-   Offer page + SOW + checklist + README CTA live.  
-   **Next concrete step (autonomous):** ensure offer/SOW/checklist templates remain accurate in wealth repo.  
+   Offer page + SOW + checklist + README CTA live and verified accurate 2026-11-28T22:14Z.  
+   **Next concrete step (autonomous):** monitor for inbound interest; keep offer live; convert any GitHub engagement into scoped help if signal arises.  
    Only after real payment: ledger write; never simulate income.
 2. **oss-inbound-help** — score 49.50 — expected $99 · effort 2 · status active  
    Next: convert one GitHub issue/reply into a paid help offer.
@@ -48,8 +48,8 @@
   "free_only": true,
   "top_experiment": "setup-session-offer",
   "top_score": 49.67,
-  "updated": "2026-11-28",
-  "next_concrete_step": "Autonomous: ensure offer/SOW/checklist templates remain accurate in wealth repo",
+  "updated": "2026-11-28T22:14Z",
+  "next_concrete_step": "Autonomous: monitor for inbound interest; keep offer/SOW/checklist live and accurate; convert any GitHub engagement into scoped help if signal arises",
   "capabilities": [
     "tracker",
     "runway",
@@ -60,6 +60,6 @@
     "public_listing",
     "setup_session_offer"
   ],
-  "roi_note": "Prefer currency fleet work: runway velocity, experiment rank/suggest, quote, public listing, setup-session offer page. Top open experiment: setup-session-offer ($149). Offer page live. Zero paid APIs. Autonomous; never fake won revenue. Signal refreshed 2026-11-28 for SO days_since_signal + next_concrete_step."
+  "roi_note": "Prefer currency fleet work: runway velocity, experiment rank/suggest, quote, public listing, setup-session offer page. Top open experiment: setup-session-offer ($149). Offer/SOW/checklist verified accurate. Zero paid APIs. Autonomous; never fake won revenue. Signal refreshed 2026-11-28T22:14Z for SO days_since_signal + next_concrete_step."
 }
 ```
