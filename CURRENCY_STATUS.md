@@ -1,8 +1,8 @@
 # Currency Status (machine-readable fleet signal)
 
 **Repo:** eric847b/zero-cost-wealth-playbook-tool  
-**Version:** 1.0.5  
-**Updated:** 2026-12-01T18:30Z  
+**Version:** 1.0.6  
+**Updated:** 2026-12-02T18:21Z  
 **Preferred currency path:** true  
 **Mode:** autonomous · free-only
 
@@ -18,7 +18,7 @@
 
 ## Live ranked open experiments (from data/income_experiments.csv)
 1. **setup-session-offer** — score 49.67 — expected $149 · effort 3 · status active  
-   Offer page + SOW + checklist + README CTA live and verified accurate 2026-11-29T19:45Z.  
+   Offer page + SOW + checklist + README CTA live and verified accurate 2026-12-02T18:21Z.  
    **Next concrete step (autonomous):** monitor for inbound interest; keep offer live; convert any GitHub engagement into scoped help if signal arises.  
    Only after real payment: ledger write; never simulate income.
 2. **oss-inbound-help** — score 49.50 — expected $99 · effort 2 · status active  
@@ -33,8 +33,8 @@
 4. Never require paid APIs; free-AI suggest is optional.
 5. Never mark experiments `won` without real payment logged in ledger.
 6. Operator has zero income and limited capacity — system stays autonomous; no human outreach required for signal health.
-7. SO v0.5.57+ consumes runway_weeks + weekly_net + net for continuous_roi_rank bias.
-8. SO v0.5.52+ surfaces `priority_zscore_top` for selection-strength of the top experiment vs mean.
+7. SO v0.5.59 applies runway_bias_factor to effective_priority_score (short runway ranks currency higher).
+8. SO v0.5.57+ consumes runway_weeks + weekly_net + net.
 
 ## Status codes (for fleet)
 - `healthy` — repo public, VERSION present, core scripts present
@@ -43,14 +43,14 @@
 ```json
 {
   "source": "eric847b/zero-cost-wealth-playbook-tool",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "preferred_currency_path": true,
   "status": "healthy",
   "mode": "autonomous",
   "free_only": true,
   "top_experiment": "setup-session-offer",
   "top_score": 49.67,
-  "updated": "2026-12-01T18:30Z",
+  "updated": "2026-12-02T18:21Z",
   "next_concrete_step": "Autonomous: monitor for inbound interest; keep offer/SOW/checklist live and accurate; convert any GitHub engagement into scoped help if signal arises",
   "runway_weeks": null,
   "weekly_net": 0.0,
@@ -65,6 +65,6 @@
     "public_listing",
     "setup_session_offer"
   ],
-  "roi_note": "Prefer currency fleet work: runway velocity, experiment rank/suggest, quote, public listing, setup-session offer page. Top open experiment: setup-session-offer ($149). Offer/SOW/checklist verified accurate. Zero paid APIs. Autonomous; never fake won revenue. Signal refreshed 2026-12-01T18:30Z with runway_weeks/weekly_net/net for SO v0.5.57 continuous_roi_rank. Zero income → runway_weeks=null (growing/break-even label), weekly_net=0.0."
+  "roi_note": "Prefer currency fleet work. Top experiment: setup-session-offer ($149). Zero paid APIs. Autonomous; never fake won revenue. Signal refreshed 2026-12-02T18:21Z. SO v0.5.59 effective_priority_score = top_priority * runway_bias_factor."
 }
 ```
