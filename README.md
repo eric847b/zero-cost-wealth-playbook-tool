@@ -2,7 +2,7 @@
 
 Personal wealth acceleration using **only free tools**. No paid APIs, no subscriptions required.
 
-**Version:** 1.0.2 · **License:** MIT
+**Version:** 1.0.8 · **License:** MIT
 
 ## Primary offer — Cashflow Setup Session ($149)
 
@@ -22,7 +22,7 @@ Only mark the experiment `won` after real paid delivery. Never fake revenue.
 Machine-readable status for `continuous_roi_rank`:
 **[CURRENCY_STATUS.md](CURRENCY_STATUS.md)** — version, capabilities, ranked open experiments, JSON block.
 
-Consumed by `eric847b/singularity-operator` via `GitHubSeamless.fetch_currency_signals()`.
+Consumed by `eric847b/singularity-operator` (v0.5.62+) via `GitHubSeamless.fetch_currency_signals()`.
 
 ## Windows single-file executables
 
@@ -50,8 +50,8 @@ wealth-runway.exe
 Push a tag `v*` (or run the **Release** workflow manually). GitHub Actions builds the Windows one-file EXEs with PyInstaller and attaches them to a GitHub Release automatically.
 
 ```bash
-git tag v1.0.2
-git push origin v1.0.2
+git tag v1.0.8
+git push origin v1.0.8
 ```
 
 ## Public listing
@@ -88,7 +88,6 @@ python scripts/quote.py --client "Acme" --item "Cashflow setup session (45–60 
 `tracker.py` · `runway.py` · `export.py` · `scripts/quote.py` · `scripts/income_experiment.py` · templates (incl. offer + SOW) · sample data · niches
 
 ## Status
-- **v1.0.2:** CURRENCY_STATUS.md fleet signal with live ranked experiments for SO continuous_roi_rank.
+- **v1.0.8:** CURRENCY_STATUS.md refreshed 2026-12-10; top experiment remains setup-session-offer ($149); SO v0.5.62 agent.md + Phase 5 noted for fleet.
 - **Offer page:** `templates/setup_session_offer.md` — client-facing $149 CTA live on main.
-- **v1.0.1:** `suggest` command — free-AI optional with heuristic fallback. Never requires a key.
 - Keep everything zero-cost. Never log simulated income.
