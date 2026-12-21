@@ -2,7 +2,7 @@
 
 **Repo:** eric847b/zero-cost-wealth-playbook-tool  
 **Version:** 1.0.8  
-**Updated:** 2026-12-13T23:20Z  
+**Updated:** 2026-12-21T02:14Z  
 **Preferred currency path:** true  
 **Mode:** autonomous · free-only
 
@@ -33,7 +33,7 @@
 4. Never require paid APIs; free-AI suggest is optional.
 5. Never mark experiments `won` without real payment logged in ledger.
 6. Operator has zero income and limited capacity — system stays autonomous; no human outreach required for signal health.
-7. SO **v0.5.63** ships priority_below_mean_count + priority_concentration_ratio; full version parity. continuous_roi_rank continues to apply `runway_bias_factor` → `effective_priority_score`.
+7. SO **v0.5.70** ships priority_skewness for ranking asymmetry insight on continuous_roi_rank; full version parity. continuous_roi_rank continues to apply `runway_bias_factor` → `effective_priority_score`.
 8. SO v0.5.57+ consumes runway_weeks + weekly_net + net.
 
 ## Status codes (for fleet)
@@ -50,7 +50,7 @@
   "free_only": true,
   "top_experiment": "setup-session-offer",
   "top_score": 49.67,
-  "updated": "2026-12-13T23:20Z",
+  "updated": "2026-12-21T02:14Z",
   "next_concrete_step": "Autonomous: monitor for inbound interest; keep offer/SOW/checklist live and accurate; convert any GitHub engagement into scoped help if signal arises",
   "runway_weeks": null,
   "weekly_net": 0.0,
@@ -65,6 +65,6 @@
     "public_listing",
     "setup_session_offer"
   ],
-  "roi_note": "Prefer currency fleet work. Top experiment: setup-session-offer ($149). Zero paid APIs. Autonomous; never fake won revenue. Signal refreshed 2026-12-13T23:20Z. SO v0.5.63 live with full parity + ranking mass insight. effective_priority_score = top_priority * runway_bias_factor."
+  "roi_note": "Prefer currency fleet work. Top experiment: setup-session-offer ($149). Zero paid APIs. Autonomous; never fake won revenue. Signal refreshed 2026-12-21T02:14Z. SO v0.5.70 live with full parity + priority_skewness asymmetry insight. effective_priority_score = top_priority * runway_bias_factor."
 }
 ```
