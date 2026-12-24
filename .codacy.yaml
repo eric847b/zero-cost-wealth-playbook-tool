@@ -1,0 +1,36 @@
+---
+# Codacy tuning for zero-cost-wealth-playbook-tool (2026-12-24).
+# Rollout of the AI-Collaboration-Hub tuning (PR #1137, verified
+# 2026-12-22: 5,833 -> 2,322 open issues, markdownlint 3,216 -> 0);
+# repo 7 of 7 (last) after self-evolve-dash (PR #78),
+# nexus-infinity-hub (PR #53), ai-chat-websites (PR #75),
+# autonomous-github-agent (PR #834), singularity-operator
+# (PR #56), and collabhub-modules (PR #6).
+#
+# State before this file (Codacy API, 2026-12-24): 12 open
+# issues, analysis current on main c5a431b3. All 12 fetched and
+# classified; every one is in production code and stays visible:
+# 5 Prospector pyflakes (F541 f-string placeholders in runway.py
+# and export.py, F401 unused import in scripts/income_experiment.py),
+# 5 Pylint (W0718 broad-except x4, W0707 re-raise in
+# .github/run_failure_solver.py), 1 Bandit B112
+# (scripts/income_experiment.py), and 1 Opengrep
+# third-party-action-not-pinned finding in
+# .github/workflows/release.yml. There is no test, archive, or
+# markdownlint noise in this repo to scope off; the *.md
+# exclusion below is the AICH rollout standard, applied
+# preventively so prose style never becomes gated noise here.
+#
+# If Codacy UI ignore rules are added later, they must be
+# copied into exclude_paths -- a config file overrides UI rules.
+#
+# Deliberately NOT excluded: all Python sources, scripts/, and
+# .github/** including workflows, where Opengrep
+# workflow-security rules must stay visible.
+engines:
+  # Markdown style only; no security or correctness value.
+  # Same as AICH.
+  markdownlint:
+    exclude_paths:
+      - "*.md"
+      - "**/*.md"
